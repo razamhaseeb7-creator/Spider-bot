@@ -1,7 +1,12 @@
 {
   "position": null,
   "BTC/USDT": {
-    "position": null
+    "position": {
+      "entry": 46833.9,
+      "stop": 46542.54129187072,
+      "target": 47276.835,
+      "entry_time": "2026-12-14 09:30:00"
+    }
   },
   "ETH/USDT": {
     "position": null
@@ -10,6 +15,6 @@
     "position": null
   },
   "_meta": {
-    "last_heartbeat": "2026-12-13 21:19:47.006574"
+    "last_heartbeat": "2026-12-14 09:35:56.767200"
   }
 }
